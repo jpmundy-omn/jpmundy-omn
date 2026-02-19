@@ -1,16 +1,13 @@
-## Hi there 👋
+# 😉 Hi, I'm John
 
-<!--
-**jpmundy-omn/jpmundy-omn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the GM at Omnavia Interiors
 
-Here are some ideas to get you started:
+## I excel at these functions:
+![Management](https://img.shields.io/badge/Management-black?style=plastic&logo=BMW&logoColor=blue)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me here:
+- [![Company](https://img.shields.io/badge/Company-Yellow?style=for-the-badge&logo=Google&logoColor=White)](https://www.omnaviainteriors.com "Omnavia")
+
+| History | Year |
+|---|---|
+| General Manager | 2023 |
